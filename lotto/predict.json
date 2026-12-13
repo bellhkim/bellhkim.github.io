@@ -1,38 +1,38 @@
 {
- "generatedAt": "2026-12-06T12:39:01+00:00",
+ "generatedAt": "2026-12-13T05:39:14+00:00",
  "target": {
-  "no": 1254,
-  "date": "2026-12-12"
+  "no": 1255,
+  "date": "2026-12-19"
  },
  "basedOn": {
-  "no": 1253,
-  "date": "2026-12-05",
+  "no": 1254,
+  "date": "2026-12-12",
   "nums": [
-   6,
-   12,
-   16,
-   20,
-   32,
-   41
+   24,
+   33,
+   36,
+   39,
+   41,
+   43
   ],
-  "bonus": 18,
-  "totalDraws": 540
+  "bonus": 23,
+  "totalDraws": 541
  },
  "main": {
   "id": "main",
   "name": "이번 주 추천 · 가장 안 나온 수",
-  "method": "최근 10년 522회 추첨에서 가장 적게 나온 6개 (번호당 기대 70회 · 실제 53~61회)",
+  "method": "최근 10년 522회 추첨에서 가장 적게 나온 6개 (번호당 기대 70회 · 실제 52~61회)",
   "nums": [
+   2,
    4,
    5,
    8,
    20,
-   25,
-   40
+   25
   ],
-  "bonus": 2,
+  "bonus": 40,
   "name_en": "This week's pick · least drawn",
-  "method_en": "The 6 drawn least in the last 10 years (522 draws; about 70 expected each, actually 53-61)"
+  "method_en": "The 6 drawn least in the last 10 years (522 draws; about 70 expected each, actually 52-61)"
  },
  "sets": [
   {
@@ -101,11 +101,11 @@
    "method": "평균 회귀: 최근 3년 중 가장 오래 안 나온 6개 (평균 간격 7.5회)",
    "nums": [
     3,
+    7,
     15,
     17,
     30,
-    37,
-    39
+    37
    ],
    "name_en": "Longest absent",
    "method_en": "Regression to the mean: the 6 absent longest in the last 3 years (average gap 7.5 draws)"
@@ -118,7 +118,7 @@
     13,
     16,
     18,
-    27,
+    28,
     31,
     38
    ],
@@ -130,14 +130,14 @@
    "name": "가중 몬테카를로",
    "method": "최근일수록 무게를 더 준 10년 빈도로 뽑은 뒤, 과거 당첨 조합의 합계·홀짝·고저 분포에 맞춘 조합",
    "nums": [
-    8,
-    13,
+    7,
     18,
     20,
-    25,
-    44
+    35,
+    38,
+    42
    ],
-   "bonus": 2,
+   "bonus": 6,
    "name_en": "Weighted Monte Carlo",
    "method_en": "Drawn by 10-year frequency weighted toward recent draws, kept only if its sum, odd/even and high/low mix look like past winners"
   }
@@ -146,8 +146,8 @@
   "10y": {
    "label": "최근 10년",
    "draws": 522,
-   "from": "2016-12-10",
-   "to": "2026-12-05",
+   "from": "2016-12-17",
+   "to": "2026-12-12",
    "expected": 69.6,
    "hot": [
     12,
@@ -158,22 +158,22 @@
     38
    ],
    "cold": [
+    2,
     4,
     5,
     8,
     20,
-    25,
-    40
+    25
    ],
-   "chi2": 41.5,
-   "sumMean": 139.2,
-   "sumSd": 30.1
+   "chi2": 43.0,
+   "sumMean": 139.5,
+   "sumSd": 30.2
   },
   "5y": {
    "label": "최근 5년",
    "draws": 261,
-   "from": "2021-12-11",
-   "to": "2026-12-05",
+   "from": "2021-12-18",
+   "to": "2026-12-12",
    "expected": 34.8,
    "hot": [
     6,
@@ -185,21 +185,21 @@
    ],
    "cold": [
     2,
+    4,
     5,
     10,
     25,
-    39,
     43
    ],
-   "chi2": 40.2,
-   "sumMean": 138.2,
-   "sumSd": 29.5
+   "chi2": 37.7,
+   "sumMean": 138.6,
+   "sumSd": 29.9
   },
   "3y": {
    "label": "최근 3년",
    "draws": 157,
-   "from": "2023-12-09",
-   "to": "2026-12-05",
+   "from": "2023-12-16",
+   "to": "2026-12-12",
    "expected": 20.9,
    "hot": [
     13,
@@ -211,21 +211,21 @@
    ],
    "cold": [
     2,
-    4,
     5,
+    14,
     17,
     22,
     43
    ],
-   "chi2": 33.9,
-   "sumMean": 138.0,
-   "sumSd": 29.1
+   "chi2": 32.9,
+   "sumMean": 138.2,
+   "sumSd": 29.5
   },
   "1y": {
    "label": "최근 1년",
    "draws": 53,
-   "from": "2025-12-06",
-   "to": "2026-12-05",
+   "from": "2025-12-13",
+   "to": "2026-12-12",
    "expected": 7.1,
    "hot": [
     13,
@@ -243,25 +243,25 @@
     14,
     26
    ],
-   "chi2": 27.6,
-   "sumMean": 141.2,
-   "sumSd": 24.0
+   "chi2": 26.2,
+   "sumMean": 142.7,
+   "sumSd": 26.1
   }
  },
  "note": "추첨은 매번 독립적이라 어떤 조합이든 당첨 확률은 8,145,060분의 1로 같아요. 지난 기록을 재미로 요약한 번호예요.",
  "note_en": "Every draw is independent, so every combination has the same 1 in 8,145,060 chance. These numbers just summarise past draws for fun.",
  "lastWeek": {
-  "no": 1253,
-  "date": "2026-12-05",
+  "no": 1254,
+  "date": "2026-12-12",
   "nums": [
-   6,
-   12,
-   16,
-   20,
-   32,
-   41
+   24,
+   33,
+   36,
+   39,
+   41,
+   43
   ],
-  "bonus": 18,
+  "bonus": 23,
   "pick": [
    4,
    5,
@@ -270,10 +270,8 @@
    25,
    40
   ],
-  "pickBonus": 23,
-  "hits": [
-   20
-  ],
+  "pickBonus": 2,
+  "hits": [],
   "bonusHit": false
  }
 }
