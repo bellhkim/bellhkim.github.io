@@ -1,38 +1,38 @@
 {
- "generatedAt": "2026-12-13T18:29:36+00:00",
+ "generatedAt": "2026-12-19T18:32:13+00:00",
  "target": {
-  "no": 1255,
-  "date": "2026-12-19"
+  "no": 1256,
+  "date": "2026-12-26"
  },
  "basedOn": {
-  "no": 1254,
-  "date": "2026-12-12",
+  "no": 1255,
+  "date": "2026-12-19",
   "nums": [
-   24,
-   33,
-   36,
-   39,
-   41,
-   43
+   4,
+   14,
+   16,
+   23,
+   31,
+   45
   ],
-  "bonus": 23,
-  "totalDraws": 541
+  "bonus": 27,
+  "totalDraws": 542
  },
  "main": {
   "id": "main",
   "name": "이번 주 추천 · 가장 안 나온 수",
-  "method": "최근 10년 522회 추첨에서 가장 적게 나온 6개 (번호당 기대 70회 · 실제 52~61회)",
+  "method": "최근 10년 522회 추첨에서 가장 적게 나온 6개 (번호당 기대 70회 · 실제 52~60회)",
   "nums": [
-   2,
    4,
    5,
    8,
    20,
-   25
+   25,
+   40
   ],
-  "bonus": 40,
+  "bonus": 2,
   "name_en": "This week's pick · least drawn",
-  "method_en": "The 6 drawn least in the last 10 years (522 draws; about 70 expected each, actually 52-61)"
+  "method_en": "The 6 drawn least in the last 10 years (522 draws; about 70 expected each, actually 52-60)"
  },
  "sets": [
   {
@@ -44,8 +44,8 @@
     13,
     16,
     18,
-    21,
-    38
+    38,
+    45
    ],
    "name_en": "Most drawn, last 10 years",
    "method_en": "Law of large numbers: the 6 drawn most often in 522 draws"
@@ -59,8 +59,8 @@
     13,
     16,
     19,
-    35,
-    38
+    38,
+    45
    ],
    "name_en": "Most drawn, last 5 years",
    "method_en": "Law of large numbers: the 6 drawn most often in 261 draws"
@@ -85,11 +85,11 @@
    "name": "최근 1년 최다 출현",
    "method": "대수의 법칙: 53회 추첨에서 가장 많이 나온 6개",
    "nums": [
-    13,
     16,
     18,
     27,
     28,
+    31,
     38
    ],
    "name_en": "Most drawn, last 1 year",
@@ -115,11 +115,11 @@
    "name": "종합 점수",
    "method": "10년 빈도 + 1년 빈도 + 공백을 표준점수로 더한 상위 6개",
    "nums": [
+    3,
     13,
     16,
     18,
     28,
-    31,
     38
    ],
    "name_en": "Combined score",
@@ -130,14 +130,14 @@
    "name": "가중 몬테카를로",
    "method": "최근일수록 무게를 더 준 10년 빈도로 뽑은 뒤, 과거 당첨 조합의 합계·홀짝·고저 분포에 맞춘 조합",
    "nums": [
-    7,
-    18,
-    20,
-    35,
-    38,
+    6,
+    13,
+    21,
+    25,
+    34,
     42
    ],
-   "bonus": 6,
+   "bonus": 17,
    "name_en": "Weighted Monte Carlo",
    "method_en": "Drawn by 10-year frequency weighted toward recent draws, kept only if its sum, odd/even and high/low mix look like past winners"
   }
@@ -146,60 +146,60 @@
   "10y": {
    "label": "최근 10년",
    "draws": 522,
-   "from": "2016-12-17",
-   "to": "2026-12-12",
+   "from": "2016-12-24",
+   "to": "2026-12-19",
    "expected": 69.6,
    "hot": [
     12,
     13,
     16,
     18,
-    21,
-    38
+    38,
+    45
    ],
    "cold": [
-    2,
     4,
     5,
     8,
     20,
-    25
+    25,
+    40
    ],
-   "chi2": 43.0,
-   "sumMean": 139.5,
-   "sumSd": 30.2
+   "chi2": 43.5,
+   "sumMean": 139.4,
+   "sumSd": 30.1
   },
   "5y": {
    "label": "최근 5년",
    "draws": 261,
-   "from": "2021-12-18",
-   "to": "2026-12-12",
+   "from": "2021-12-25",
+   "to": "2026-12-19",
    "expected": 34.8,
    "hot": [
     6,
     13,
     16,
     19,
-    35,
-    38
+    38,
+    45
    ],
    "cold": [
     2,
-    4,
     5,
     10,
     25,
+    39,
     43
    ],
-   "chi2": 37.7,
-   "sumMean": 138.6,
-   "sumSd": 29.9
+   "chi2": 37.6,
+   "sumMean": 138.7,
+   "sumSd": 29.8
   },
   "3y": {
    "label": "최근 3년",
    "draws": 157,
-   "from": "2023-12-16",
-   "to": "2026-12-12",
+   "from": "2023-12-23",
+   "to": "2026-12-19",
    "expected": 20.9,
    "hot": [
     13,
@@ -212,66 +212,68 @@
    "cold": [
     2,
     5,
-    14,
+    10,
     17,
     22,
     43
    ],
-   "chi2": 32.9,
-   "sumMean": 138.2,
-   "sumSd": 29.5
+   "chi2": 32.8,
+   "sumMean": 138.0,
+   "sumSd": 29.4
   },
   "1y": {
    "label": "최근 1년",
    "draws": 53,
-   "from": "2025-12-13",
-   "to": "2026-12-12",
+   "from": "2025-12-20",
+   "to": "2026-12-19",
    "expected": 7.1,
    "hot": [
-    13,
     16,
     18,
     27,
     28,
+    31,
     38
    ],
    "cold": [
-    3,
     5,
     7,
     12,
-    14,
-    26
+    21,
+    26,
+    37
    ],
-   "chi2": 26.2,
-   "sumMean": 142.7,
+   "chi2": 32.1,
+   "sumMean": 142.4,
    "sumSd": 26.1
   }
  },
  "note": "추첨은 매번 독립적이라 어떤 조합이든 당첨 확률은 8,145,060분의 1로 같아요. 지난 기록을 재미로 요약한 번호예요.",
  "note_en": "Every draw is independent, so every combination has the same 1 in 8,145,060 chance. These numbers just summarise past draws for fun.",
  "lastWeek": {
-  "no": 1254,
-  "date": "2026-12-12",
+  "no": 1255,
+  "date": "2026-12-19",
   "nums": [
-   24,
-   33,
-   36,
-   39,
-   41,
-   43
+   4,
+   14,
+   16,
+   23,
+   31,
+   45
   ],
-  "bonus": 23,
+  "bonus": 27,
   "pick": [
+   2,
    4,
    5,
    8,
    20,
-   25,
-   40
+   25
   ],
-  "pickBonus": 2,
-  "hits": [],
+  "pickBonus": 40,
+  "hits": [
+   4
+  ],
   "bonusHit": false
  }
 }
